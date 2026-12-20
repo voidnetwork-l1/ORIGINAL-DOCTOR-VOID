@@ -180,3 +180,11 @@ Additional documents will be published progressively.
 © 2026 Doctor Void. All rights reserved.
 
 </div>
+
+
+---
+
+## Official Websites
+
+- [doctorvoid.com](https://doctorvoid.com/) — The origin story, philosophy, and founding manifesto of Doctor Void.
+- [void-network.com](https://void-network.com/) — The official VOID NETWORK blockchain portal, testnet, tokenomics, and development roadmap.
