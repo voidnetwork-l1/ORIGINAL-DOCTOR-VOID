@@ -2,6 +2,8 @@
 
 *December 20, 2026*
 
+![VOID NETWORK — Testnet Development](void-network-testnet.webp)
+
 ---
 
 The world has grown accustomed to waking up to headlines about market crashes, security breaches, financial traps, and loud promises of instant wealth. We have learned to measure wealth in numbers, success in money, and human life in the number of years lived. Amid this exhaustion, people have stopped believing in anyone — even themselves — when it comes to the future.
