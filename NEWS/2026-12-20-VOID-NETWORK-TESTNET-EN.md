@@ -2,7 +2,7 @@
 
 *December 20, 2026*
 
-![VOID NETWORK — Testnet Development](./void-network-testnet.webp)
+![VOID NETWORK — Testnet Development](./void-network-testnet.webp.png)
 
 ---
 
